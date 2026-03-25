@@ -1,0 +1,23 @@
+{
+  "name": "infra-practice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rick2Ricardo/infra-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rick2Ricardo/infra-practice/issues"
+  },
+  "homepage": "https://github.com/Rick2Ricardo/infra-practice#readme",
+  "description": "",
+  "dependencies": {
+    "pg": "^8.20.0"
+  }
+}
